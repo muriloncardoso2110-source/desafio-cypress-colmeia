@@ -1,4 +1,4 @@
-# Desafio de Automação de Testes - Gestão de Bancos de Dados (Colmeia)
+# Desafio de Automação de Testes - Gestão de Bancos de Dados (ColmeIA)
 
 Este repositório é da automação de testes desenvolvida para validar a funcionalidade de criação e gestão de bancos de dados no ambiente de QA da ColmeIA.
 
